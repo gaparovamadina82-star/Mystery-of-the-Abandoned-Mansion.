@@ -50,3 +50,5 @@ The Player object stores the player's progress.
 9. EXTERNAL SERVICES
 No external services are required to run the game.
 GitHub is used to host the source code.
+GITHUB REPOSITORY
+https://github.com/gaparovamadina82-star/Mystery-of-the-Abandoned-Mansion./edit/main/readme.txt
